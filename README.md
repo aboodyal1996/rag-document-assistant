@@ -65,8 +65,7 @@ rag-document-assistant/
 ├── data/
 │   └── notes.pdf               # Your own PDF (not included in the repo)
 ├── screenshots/
-│   ├── query_1.jpg             # Sample Q&A output 1 (English)
-│   └── query_2.jpg             # Sample Q&A output 2 (Arabic)
+│   └── query_1.jpg             # Sample Q&A output (English)
 ├── app.py                      # Main RAG pipeline & Gradio UI script
 ├── requirements.txt            # Project dependencies
 ├── .gitignore                  # Ignored local/virtual environment files
@@ -134,19 +133,13 @@ Open the local URL displayed in your terminal (typically `http://127.0.0.1:7860`
 
 ## 📸 Screenshots
 
-Below are examples demonstrating the assistant answering questions strictly based on the uploaded document:
+Below is an example of the assistant answering a question based on the uploaded document:
 
-### Example 1: Summarizing Key Concepts (English)
+### Example: Summarizing Key Concepts (English)
 
 > **Prompt:** *"What are the main ideas covered in the file?"*
 
 ![English query and answer in the Gradio UI](screenshots/query_1.jpg)
-
-### Example 2: Specific Detail Extraction (Arabic)
-
-> **Prompt:** *"ما هي الأفكار الرئيسية التي يتناولها الملف؟"*
-
-![Arabic query and answer in the Gradio UI](screenshots/query_2.jpg)
 
 ---
 
