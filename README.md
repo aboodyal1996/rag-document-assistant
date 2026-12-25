@@ -63,7 +63,7 @@ Large Language Models (LLMs) often hallucinate or lack access to private, domain
 rag-document-assistant/
 │
 ├── data/
-│   └── notes.pdf               # Your own PDF (not included in the repo)
+│   └── notes.pdf               # Demo document used for the knowledge base
 ├── screenshots/
 │   └── query_1.jpg             # Sample Q&A output (English)
 ├── app.py                      # Main RAG pipeline & Gradio UI script
@@ -119,7 +119,7 @@ pip install -r requirements.txt
 
 
 4. **Add your document:**
-No PDF is included in this repository. Create a `data/` folder in the project root and put your own PDF in it as `data/notes.pdf`, or change `PDF_PATH` in `app.py` to match your filename.
+A demo PDF is included at `data/notes.pdf`. To use your own document, replace that file or change `PDF_PATH` in `app.py` to match your filename.
 5. **Run the application:**
 ```bash
 python app.py

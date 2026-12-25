@@ -78,6 +78,3 @@ chroma_db/
 *.gguf
 weights/
 *.zip
-
-# user documents
-data/*.pdf
