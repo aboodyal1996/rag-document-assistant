@@ -59,7 +59,7 @@ Large Language Models (LLMs) often hallucinate or lack access to private, domain
 ## 📂 Repository Structure
 
 ```text
-Project-rag-powered-assistant/
+rag-document-assistant/
 │
 ├── data/
 │   └── notes.pdf               # Your own PDF (not included in the repo)
@@ -92,8 +92,8 @@ ollama pull qwen2.5:1.5b
 
 1. **Clone the repository:**
 ```bash
-git clone [https://github.com/aboodyal1996/Project-rag-powered-assistant.git](https://github.com/aboodyal1996/Project-rag-powered-assistant.git)
-cd Project-rag-powered-assistant
+git clone https://github.com/aboodyal1996/rag-document-assistant.git
+cd rag-document-assistant
 
 ```
 
@@ -131,7 +131,7 @@ Open the local URL displayed in your terminal (typically `http://127.0.0.1:7860`
 
 ---
 
-## 📸 Sample Queries & Output
+## 📸 Screenshots
 
 Below are examples demonstrating the assistant answering questions strictly based on the uploaded document:
 
@@ -139,9 +139,13 @@ Below are examples demonstrating the assistant answering questions strictly base
 
 > **Prompt:** *"What are the main ideas covered in the file?"*
 
+![English query and answer in the Gradio UI](screenshots/query_1.jpg)
+
 ### Example 2: Specific Detail Extraction (Arabic)
 
 > **Prompt:** *"ما هي الأفكار الرئيسية التي يتناولها الملف؟"*
+
+![Arabic query and answer in the Gradio UI](screenshots/query_2.jpg)
 
 ---
 
