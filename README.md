@@ -34,6 +34,7 @@ Large Language Models (LLMs) often hallucinate or lack access to private, domain
 |   Final Grounded  | <--- |  Ollama LLM         | <--- |  InMemoryVectorStore  |
 |   Answer (Gradio) |      |  (Qwen 2.5 - 1.5B)  |      |  (Top-K Search)       |
 +-------------------+      +---------------------+      +-----------------------+
+```
 
 ### How It Works
 
