@@ -62,7 +62,7 @@ Large Language Models (LLMs) often hallucinate or lack access to private, domain
 Project-rag-powered-assistant/
 │
 ├── data/
-│   └── notes.pdf               # Sample document used for knowledge base
+│   └── notes.pdf               # Your own PDF (not included in the repo)
 ├── screenshots/
 │   ├── query_1.jpg             # Sample Q&A output 1 (English)
 │   └── query_2.jpg             # Sample Q&A output 2 (Arabic)
@@ -119,7 +119,7 @@ pip install -r requirements.txt
 
 
 4. **Add your document:**
-Place your target PDF file inside the `data/` folder and ensure the filename matches the path in `app.py` (default: `data/notes.pdf`).
+No PDF is included in this repository. Create a `data/` folder in the project root and put your own PDF in it as `data/notes.pdf`, or change `PDF_PATH` in `app.py` to match your filename.
 5. **Run the application:**
 ```bash
 python app.py
