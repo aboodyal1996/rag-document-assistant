@@ -60,3 +60,21 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+
+# secrets
+credentials.json
+token.json
+
+# local environments, caches and vector stores
+.venv/
+.gradio/
+chroma_db/
+*.sqlite3
+
+# model weights and archives
+*.pt
+*.pth
+*.onnx
+*.gguf
+weights/
+*.zip
